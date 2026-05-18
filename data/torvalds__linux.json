@@ -1,0 +1,218 @@
+{
+  "repo": "torvalds/linux",
+  "fetched_at": "2026-05-18T22:34:52.926162+00:00",
+  "commits": [
+    {
+      "sha": "4d3a2a466b8d68d852a1f3bbf11204b718428dc4",
+      "message": "HID: core: Fix size_t specifier in hid_report_raw_event()",
+      "author": "Nathan Chancellor",
+      "date": "2026-05-17T04:51:01Z",
+      "url": "https://github.com/torvalds/linux/commit/4d3a2a466b8d68d852a1f3bbf11204b718428dc4"
+    },
+    {
+      "sha": "4bf5d3da79c48e1df4bab82c9680c53adeff7820",
+      "message": "Merge tag 'media/v7.1-3' of git://git.kernel.org/pub/scm/linux/kernel/git/mchehab/linux-media",
+      "author": "Linus Torvalds",
+      "date": "2026-05-18T15:45:32Z",
+      "url": "https://github.com/torvalds/linux/commit/4bf5d3da79c48e1df4bab82c9680c53adeff7820"
+    },
+    {
+      "sha": "5dfa01ef37a8b944773aef8dee747cd76dec4234",
+      "message": "Merge tag 'vfs-7.1-rc5.fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/vfs/vfs",
+      "author": "Linus Torvalds",
+      "date": "2026-05-18T14:30:31Z",
+      "url": "https://github.com/torvalds/linux/commit/5dfa01ef37a8b944773aef8dee747cd76dec4234"
+    },
+    {
+      "sha": "5200f5f493f79f14bbdc349e402a40dfb32f23c8",
+      "message": "Linux 7.1-rc4",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T20:59:58Z",
+      "url": "https://github.com/torvalds/linux/commit/5200f5f493f79f14bbdc349e402a40dfb32f23c8"
+    },
+    {
+      "sha": "e5d505e3664bb31f59776b7b3873965228fe944f",
+      "message": "Merge tag 'trace-v7.1-rc3' of git://git.kernel.org/pub/scm/linux/kernel/git/trace/linux-trace",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T19:02:31Z",
+      "url": "https://github.com/torvalds/linux/commit/e5d505e3664bb31f59776b7b3873965228fe944f"
+    },
+    {
+      "sha": "23e6a1ca04ae44806439a5a446e62e4d42e80bb4",
+      "message": "virt: sev-guest: Do not use host-controlled page order in cleanup path",
+      "author": "Carlos L\u00f3pez",
+      "date": "2026-05-12T10:00:41Z",
+      "url": "https://github.com/torvalds/linux/commit/23e6a1ca04ae44806439a5a446e62e4d42e80bb4"
+    },
+    {
+      "sha": "e7f24a388e703e505a7f8d014a428308b35e8f94",
+      "message": "Merge tag 'x86-urgent-2026-05-17' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T18:40:18Z",
+      "url": "https://github.com/torvalds/linux/commit/e7f24a388e703e505a7f8d014a428308b35e8f94"
+    },
+    {
+      "sha": "46cd5b22e58805b5651dfc732cd23615e940ac8d",
+      "message": "Merge tag 'timers-urgent-2026-05-17' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T18:07:09Z",
+      "url": "https://github.com/torvalds/linux/commit/46cd5b22e58805b5651dfc732cd23615e940ac8d"
+    },
+    {
+      "sha": "c97481ab7973ef21084e71b8e965b51e69b574df",
+      "message": "Merge tag 'sched-urgent-2026-05-17' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T17:59:32Z",
+      "url": "https://github.com/torvalds/linux/commit/c97481ab7973ef21084e71b8e965b51e69b574df"
+    },
+    {
+      "sha": "daa3de23f9e8a60cc817b0b714f6ba3b70799de2",
+      "message": "Merge tag 'ras-urgent-2026-05-17' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T17:50:13Z",
+      "url": "https://github.com/torvalds/linux/commit/daa3de23f9e8a60cc817b0b714f6ba3b70799de2"
+    },
+    {
+      "sha": "ec296ebf6d6dffef27ab1f01b7fd8bdd9d097a4f",
+      "message": "Merge tag 'irq-urgent-2026-05-17' of git://git.kernel.org/pub/scm/linux/kernel/git/tip/tip",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T17:34:15Z",
+      "url": "https://github.com/torvalds/linux/commit/ec296ebf6d6dffef27ab1f01b7fd8bdd9d097a4f"
+    },
+    {
+      "sha": "f7c79949bef47ff93167c8ae85a07ac006ed7139",
+      "message": "Merge tag 'riscv-for-linus-7.1-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/riscv/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T16:33:49Z",
+      "url": "https://github.com/torvalds/linux/commit/f7c79949bef47ff93167c8ae85a07ac006ed7139"
+    },
+    {
+      "sha": "1405a07192a3c5420c5fd7437f7945ebe1e71ad7",
+      "message": "Merge tag 'hwmon-for-v7.1-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/groeck/linux-staging",
+      "author": "Linus Torvalds",
+      "date": "2026-05-17T16:23:28Z",
+      "url": "https://github.com/torvalds/linux/commit/1405a07192a3c5420c5fd7437f7945ebe1e71ad7"
+    },
+    {
+      "sha": "55a0005518195fdea1fd2991b07644f8dc97ea8e",
+      "message": "tracing: Fix desc in error path for the trace remote test module",
+      "author": "Vincent Donnefort",
+      "date": "2026-05-15T20:16:16Z",
+      "url": "https://github.com/torvalds/linux/commit/55a0005518195fdea1fd2991b07644f8dc97ea8e"
+    },
+    {
+      "sha": "fe6f8e913df9319db03fd107671ff02f104ca38c",
+      "message": "Merge tag 'powerpc-7.1-3' of git://git.kernel.org/pub/scm/linux/kernel/git/powerpc/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-16T16:53:14Z",
+      "url": "https://github.com/torvalds/linux/commit/fe6f8e913df9319db03fd107671ff02f104ca38c"
+    },
+    {
+      "sha": "b6a08b017f8c7723c7e4c3fc460a3a7bf5870b2c",
+      "message": "Merge tag 'sound-7.1-rc4' of git://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound",
+      "author": "Linus Torvalds",
+      "date": "2026-05-16T16:32:30Z",
+      "url": "https://github.com/torvalds/linux/commit/b6a08b017f8c7723c7e4c3fc460a3a7bf5870b2c"
+    },
+    {
+      "sha": "873e919e3101063a7a75989510ccfc125a4391cf",
+      "message": "hwmon: (lm90) Add lock protection to lm90_alert",
+      "author": "Guenter Roeck",
+      "date": "2026-05-14T21:41:00Z",
+      "url": "https://github.com/torvalds/linux/commit/873e919e3101063a7a75989510ccfc125a4391cf"
+    },
+    {
+      "sha": "b09a45601094c7f4ec4db8090b825fa61e169d93",
+      "message": "hwmon: (lm90) Stop work before releasing hwmon device",
+      "author": "Guenter Roeck",
+      "date": "2026-05-14T21:31:49Z",
+      "url": "https://github.com/torvalds/linux/commit/b09a45601094c7f4ec4db8090b825fa61e169d93"
+    },
+    {
+      "sha": "6916d5703ddf9a38f1f6c2cc793381a24ee914c6",
+      "message": "Merge tag 'drm-fixes-2026-05-16' of https://gitlab.freedesktop.org/drm/kernel",
+      "author": "Linus Torvalds",
+      "date": "2026-05-16T00:00:45Z",
+      "url": "https://github.com/torvalds/linux/commit/6916d5703ddf9a38f1f6c2cc793381a24ee914c6"
+    },
+    {
+      "sha": "dc366607c41c45fd0ae6f3db090f31dd611b644a",
+      "message": "drm: Replace old pointer to new idr",
+      "author": "Edward Adam Davis",
+      "date": "2026-05-13T04:30:50Z",
+      "url": "https://github.com/torvalds/linux/commit/dc366607c41c45fd0ae6f3db090f31dd611b644a"
+    },
+    {
+      "sha": "36343a8ff328efd3eb5604e3567d63e6c7906deb",
+      "message": "Merge tag 'arm64-fixes' of git://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T22:40:25Z",
+      "url": "https://github.com/torvalds/linux/commit/36343a8ff328efd3eb5604e3567d63e6c7906deb"
+    },
+    {
+      "sha": "30e0ff6d6a83586486674c343db5e9d933bd92e0",
+      "message": "Merge tag 'iommu-fixes-v7.1-rc3' of git://git.kernel.org/pub/scm/linux/kernel/git/iommu/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T22:22:26Z",
+      "url": "https://github.com/torvalds/linux/commit/30e0ff6d6a83586486674c343db5e9d933bd92e0"
+    },
+    {
+      "sha": "3bf83e47b497d2630d2dcb408ec14ad95050cead",
+      "message": "Merge tag 'vfio-v7.1-rc4' of https://github.com/awilliam/linux-vfio",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T22:13:02Z",
+      "url": "https://github.com/torvalds/linux/commit/3bf83e47b497d2630d2dcb408ec14ad95050cead"
+    },
+    {
+      "sha": "396db75a1f7fb7b34b0b6101e3802bc418c4e868",
+      "message": "Merge tag 'drm-misc-fixes-2026-05-15' of https://gitlab.freedesktop.org/drm/misc/kernel into drm-fixes",
+      "author": "Dave Airlie",
+      "date": "2026-05-15T21:55:49Z",
+      "url": "https://github.com/torvalds/linux/commit/396db75a1f7fb7b34b0b6101e3802bc418c4e868"
+    },
+    {
+      "sha": "b0662be9131d87d8858d34d6134500e109dff958",
+      "message": "Merge tag 'v7.1-rc4-smb3-client-fixes' of git://git.samba.org/sfrench/cifs-2.6",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T21:52:17Z",
+      "url": "https://github.com/torvalds/linux/commit/b0662be9131d87d8858d34d6134500e109dff958"
+    },
+    {
+      "sha": "fcbf68d32ff732b78122690e862d260b000e19e2",
+      "message": "Merge tag 'ceph-for-7.1-rc4' of https://github.com/ceph/ceph-client",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T21:48:09Z",
+      "url": "https://github.com/torvalds/linux/commit/fcbf68d32ff732b78122690e862d260b000e19e2"
+    },
+    {
+      "sha": "96f34d185cce4dd0967acce8830775374821f9bc",
+      "message": "Merge tag 'drm-xe-fixes-2026-05-14' of https://gitlab.freedesktop.org/drm/xe/kernel into drm-fixes",
+      "author": "Dave Airlie",
+      "date": "2026-05-15T21:47:06Z",
+      "url": "https://github.com/torvalds/linux/commit/96f34d185cce4dd0967acce8830775374821f9bc"
+    },
+    {
+      "sha": "a8b0b72255d09bb12ada5620cd6ced91adde5ac8",
+      "message": "Merge tag 'for-7.1-rc3-tag' of git://git.kernel.org/pub/scm/linux/kernel/git/kdave/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T20:22:07Z",
+      "url": "https://github.com/torvalds/linux/commit/a8b0b72255d09bb12ada5620cd6ced91adde5ac8"
+    },
+    {
+      "sha": "663ea69540c8d7ba332c9a3129d7f3cf5de50d9b",
+      "message": "Merge tag 'xfs-fixes-7.1-rc4' of git://git.kernel.org/pub/scm/fs/xfs/xfs-linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T20:17:46Z",
+      "url": "https://github.com/torvalds/linux/commit/663ea69540c8d7ba332c9a3129d7f3cf5de50d9b"
+    },
+    {
+      "sha": "56ec2b646de6349c8c8c05c8df17b4d8998c467a",
+      "message": "Merge tag 'nfsd-7.1-1' of git://git.kernel.org/pub/scm/linux/kernel/git/cel/linux",
+      "author": "Linus Torvalds",
+      "date": "2026-05-15T20:11:41Z",
+      "url": "https://github.com/torvalds/linux/commit/56ec2b646de6349c8c8c05c8df17b4d8998c467a"
+    }
+  ],
+  "pull_requests": [],
+  "issues": []
+}
